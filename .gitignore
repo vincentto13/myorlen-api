@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# HAR capture files (contain session tokens and credentials)
+*.har
+
+# Downloaded invoices
+*.pdf
+
+# Editor swap files
+*.swp
+*.swo

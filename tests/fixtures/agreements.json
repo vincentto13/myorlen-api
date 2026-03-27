@@ -1,0 +1,20 @@
+{
+  "Code": 0,
+  "Agreements": [
+    {
+      "AgreementNumber": "11141UN00000000001",
+      "ClientNumber": "100200",
+      "Active": true,
+      "StartDate": "2020-01-01",
+      "EndDate": null,
+      "Address": {
+        "Ulica": "Przykładowa",
+        "UlicaTyp": "ul.",
+        "NrBudynku": "1",
+        "NrLokalu": "2",
+        "KodPocztowy": "00-001",
+        "Miejscowosc": "Warszawa"
+      }
+    }
+  ]
+}

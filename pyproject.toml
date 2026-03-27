@@ -1,0 +1,61 @@
+[project]
+name = "myorlen-api"
+dynamic = ["version"]
+description = "Async/sync Python client for the myORLEN eBOK (formerly PGNiG) self-care portal"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Pawel Rapkiewicz", email = "pawel.rapkiewicz@gmail.com" },
+]
+keywords = ["myorlen", "pgnig", "orlen", "gas", "poland", "utility", "api-client"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Framework :: AsyncIO",
+    "Typing :: Typed",
+]
+requires-python = ">=3.12"
+dependencies = [
+    "aiohttp>=3.9",
+]
+
+[project.urls]
+Homepage = "https://github.com/vincentto13/myorlen-api"
+Source = "https://github.com/vincentto13/myorlen-api"
+"Bug Tracker" = "https://github.com/vincentto13/myorlen-api/issues"
+
+[project.optional-dependencies]
+mcp = [
+    "mcp>=1.0.0",
+]
+
+[project.scripts]
+myorlen-mcp = "myorlen.mcp_server:main"
+
+[tool.hatch.version]
+source = "vcs"
+
+[build-system]
+requires = ["hatchling", "hatch-vcs"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["myorlen"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-asyncio>=0.24",
+    "aioresponses>=0.7",
+    "mcp>=1.0.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

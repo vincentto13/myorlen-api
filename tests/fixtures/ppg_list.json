@@ -1,0 +1,21 @@
+{
+  "Code": 0,
+  "PpgList": [
+    {
+      "IdPPG": "0000000000000000000001",
+      "MeterNumber": "0000000000000000000001",
+      "Tariff": "W-2.1",
+      "ContractNumber": "UMOWA-001",
+      "ReadingDateUtc": "2025-03-31T00:00:00",
+      "ReadingValue": 1234.5,
+      "Address": {
+        "Ulica": "Przykładowa",
+        "UlicaTyp": "ul.",
+        "NrBudynku": "1",
+        "NrLokalu": "2",
+        "KodPocztowy": "00-001",
+        "Miejscowosc": "Warszawa"
+      }
+    }
+  ]
+}

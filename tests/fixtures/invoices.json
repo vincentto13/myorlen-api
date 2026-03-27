@@ -1,0 +1,35 @@
+{
+  "Code": 0,
+  "InvoicesList": [
+    {
+      "Number": "P/100200/0001/25/5",
+      "Date": "2025-04-23",
+      "SellDate": "2025-03-31",
+      "GrossAmount": 644.83,
+      "AmountToPay": 0.0,
+      "IsPaid": true,
+      "PayingDeadlineDate": "2025-05-07",
+      "StartDate": "2025-01-01",
+      "EndDate": "2025-03-31",
+      "PDFPrintAllowed": true,
+      "AgreementNumber": "11141UN00000000001",
+      "WearM3": 312.5,
+      "WearKWH": 3280.0
+    },
+    {
+      "Number": "P/100200/0001/25/4",
+      "Date": "2025-04-23",
+      "SellDate": "2025-03-31",
+      "GrossAmount": 636.55,
+      "AmountToPay": 636.55,
+      "IsPaid": false,
+      "PayingDeadlineDate": "2025-05-07",
+      "StartDate": "2024-10-01",
+      "EndDate": "2024-12-31",
+      "PDFPrintAllowed": false,
+      "AgreementNumber": "11141UN00000000001",
+      "WearM3": null,
+      "WearKWH": null
+    }
+  ]
+}

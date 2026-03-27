@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "myorlen": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "python", "-m", "myorlen.mcp_server"]
+    }
+  }
+}
